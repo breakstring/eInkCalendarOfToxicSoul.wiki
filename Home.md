@@ -1,1 +1,1 @@
-Welcome to the eInkCalendarOfToxicSoul wiki!
+[电量消耗](https://github.com/breakstring/eInkCalendarOfToxicSoul/wiki/%E7%94%B5%E9%87%8F%E6%B6%88%E8%80%97)
